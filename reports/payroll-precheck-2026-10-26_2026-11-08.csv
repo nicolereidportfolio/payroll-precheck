@@ -1,0 +1,12 @@
+severity,check,employee_id,name,detail
+Fix before submitting,Duplicate entry,E1002,Blake Patel,REG 8 h on 2026-10-26 was entered twice.
+Fix before submitting,Hours don't match clock times,E1006,Frankie Cohen,"2026-10-31 22:00–06:00 is 9.00 h by the clock, but 8.00 h were reported. Check for a daylight saving change or a typo."
+Fix before submitting,Inactive employee paid,E1015,Oakley Ford,Status is Terminated but hours were submitted.
+Fix before submitting,Invalid pay code,E1011,Kai Morgan,'OVT' on 2026-11-06 is not a valid pay code.
+Fix before submitting,Missing daily overtime,E1004,Dana Okafor,10.00 regular hours on 2026-11-03. California requires overtime after 8 hours in a day.
+Fix before submitting,Missing double time,E1013,Morgan Tate,13.00 hours worked on 2026-11-05 with no double time. California requires it after 12 hours.
+Fix before submitting,Unknown employee,E2040,Unknown,Timecard for 2026-11-02 has no employee record.
+Confirm,Active employee with no hours,E1019,Sage Murphy,No timecards this period. Confirm leave or a missing timesheet.
+Confirm,Direct deposit changed,E1009,Indie Nguyen,Bank details changed 2026-10-29. Confirm the change with the employee by phone before paying.
+Confirm,Large change from last run,E1017,Quinn Ellis,"Gross $2,640.00 vs $1,920.00 last run (+38%)."
+Confirm,Withholding update,E1004,Dana Okafor,New W-4 received 2026-10-27. Confirm it is entered before this run.
